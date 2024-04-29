@@ -151,5 +151,4 @@ jour, mois))
      nyctinastie_dans_annee(temperatures_moyennes, ov_nyctinastie_lotus, tp_lotus_linearise)
      ```
 
-### Résumé
 Chacune de ces fonctions est conçue pour faciliter l'analyse et la visualisation des réponses nyctinastiques du lotus sacré, en fonction de divers facteurs environnementaux. Elles permettent de mener des études détaillées sur le comportement végétal, offrant des insights dans les mécanismes biologiques de la nyctinastie.
