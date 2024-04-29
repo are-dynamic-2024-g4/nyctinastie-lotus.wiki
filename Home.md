@@ -1,6 +1,6 @@
 ### Documentation d'utilisation des fonctions de modélisation de la nyctinastie des plantes
 
-Ce notebook Jupyter inclut plusieurs fonctions Python destinées à modéliser, analyser, et visualiser la nyctinastie du lotus sacré (Nelumbo nucifera) en fonction de la température.
+Le notebook Jupyter utilisé peut être télécharger dans sur ce git dans le dossier primaire. Il inclut plusieurs fonctions Python destinées à modéliser, analyser, et visualiser la nyctinastie du lotus sacré (Nelumbo nucifera) en fonction de la température.
 
 #### 1. `nom_court_mois(mois)`
 - **Description** : Renvoie l'abréviation du nom du mois basée sur un index numérique (1 pour janvier, 2 pour février, etc.).
