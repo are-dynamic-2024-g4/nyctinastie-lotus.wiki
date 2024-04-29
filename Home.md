@@ -112,5 +112,44 @@ jour, mois))
 - **Usage** : Cette fonction est particulièrement utile pour visualiser les variations diurnes de nyctinastie et mieux comprendre comment les conditions environnementales affectent la plante à différentes heures.
 
 
+#### 16. `graphique_nyctinastie_1plante(npjournalier, mois)` :
+   - Cette fonction trace un graphique pour visualiser l'évolution du taux d'ouverture pour chaque jour et heure d'un mois donné.
+   - **Paramètres :**
+     - `npjournalier` : Données nyctinastiques journalières pour un mois spécifique.
+     - `mois` : Mois spécifique.
+   - **Exemple d'utilisation :**
+     ```python
+     graphique_nyctinastie_1plante(npjournalier, mois)
+     ```
+
+#### 17. `nyctinastie_moyenne_mensuelle(mois, donnees_temperature, ov_nyctinastie, tp_nyctinastie, jf=False, debut_fleuraison=(7, 6), fin_fleuraison=(24, 9))` :
+   - Cette fonction retourne les moyennes mensuelles des paramètres nyctinastiques.
+   - **Paramètres :**
+     - `mois` : Mois spécifique.
+     - `donnees_temperature` : Données de température.
+     - `ov_nyctinastie` : Données nyctinastiques du lotus.
+     - `tp_nyctinastie` : Taux d’ouverture en fonction de la température.
+     - `jf` : Journée froide (par défaut False).
+     - `debut_fleuraison` : Début de la période de floraison (par défaut (7, 6)).
+     - `fin_fleuraison` : Fin de la période de floraison (par défaut (24, 9)).
+   - **Exemple d'utilisation :**
+     ```python
+     nyctinastie_moyenne_mensuelle(1, temperatures_moyennes, ov_nyctinastie_lotus, tp_lotus_linearise)
+     ```
+
+#### 18. `nyctinastie_dans_annee(donnees_temperature, ov_nyctinastie, tp_nyctinastie, jf=False, debut_fleuraison=(7, 6), fin_fleuraison=(24, 9))` :
+   - Cette fonction retourne les statistiques nyctinastiques pour chaque mois de l'année.
+   - **Paramètres :**
+     - `donnees_temperature` : Données de température.
+     - `ov_nyctinastie` : Données nyctinastiques du lotus.
+     - `tp_nyctinastie` : Taux d’ouverture en fonction de la température.
+     - `jf` : Journée froide (par défaut False).
+     - `debut_fleuraison` : Début de la période de floraison (par défaut (7, 6)).
+     - `fin_fleuraison` : Fin de la période de floraison (par défaut (24, 9)).
+   - **Exemple d'utilisation :**
+     ```python
+     nyctinastie_dans_annee(temperatures_moyennes, ov_nyctinastie_lotus, tp_lotus_linearise)
+     ```
+
 ### Résumé
 Chacune de ces fonctions est conçue pour faciliter l'analyse et la visualisation des réponses nyctinastiques des plantes, en particulier le lotus sacré, en fonction de divers facteurs environnementaux. Elles permettent de mener des études détaillées sur le comportement végétal, offrant des insights précieux dans les mécanismes biologiques de la nyctinastie.
